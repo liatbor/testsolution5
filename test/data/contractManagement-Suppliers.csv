@@ -1,0 +1,6 @@
+ID;companyName;contactPerson;email;phone;address;status;registrationDate
+568a411d-bcd3-4d30-9cc7-a303219b6522;TechSolutions Inc.;John Smith;john.smith@techsolutions.com;+1-555-0101;123 Tech Street, Silicon Valley, CA 94000;Active;2023-01-15
+7fcc95b0-982f-4708-b0f8-f1c17aaf50e7;Global Manufacturing Ltd.;Maria Garcia;maria.garcia@globalmanuf.com;+44-20-7946-0958;45 Industrial Park, Manchester M1 1AA, UK;Active;2023-02-20
+7466f5c7-8e22-4e8e-87d0-1dcf51f7bcdf;Office Supplies Pro;David Chen;david.chen@officesupplies.com;+1-555-0202;789 Supply Chain Ave, Chicago, IL 60601;Active;2023-03-10
+37a132bb-89cc-40df-abd2-e0b7a90a0de5;Construction Materials Corp;Sarah Johnson;sarah.johnson@constructcorp.com;+1-555-0303;456 Builder's Row, Houston, TX 77001;Inactive;2022-11-05
+39f06f6c-05f1-4a72-841f-6e2bf3ecae06;IT Services Group;Michael Brown;michael.brown@itservices.com;+1-555-0404;321 Digital Blvd, Austin, TX 78701;Active;2023-04-22
